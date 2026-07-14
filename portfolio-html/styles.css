@@ -2,21 +2,21 @@
    CSS Variables (Design Tokens)
    ======================================== */
 :root {
-    /* Colors - Light Mode */
-    --color-background: #ffffff;
-    --color-foreground: #1a1a1a;
+    /* Colors - Light Mode (Bone/Linen palette) */
+    --color-background: #F4F5F0;
+    --color-foreground: #1A1A1A;
     --color-primary: #16a34a;
     --color-primary-hover: #15803d;
     --color-primary-foreground: #ffffff;
-    --color-secondary: #f5f5f5;
-    --color-secondary-foreground: #1a1a1a;
-    --color-muted: #f5f5f5;
-    --color-muted-foreground: #737373;
+    --color-secondary: #EDEEE9;
+    --color-secondary-foreground: #1A1A1A;
+    --color-muted: #EDEEE9;
+    --color-muted-foreground: #5C5C5C;
     --color-accent: #16a34a;
     --color-accent-foreground: #ffffff;
-    --color-border: #e5e5e5;
-    --color-card: #ffffff;
-    --color-card-foreground: #1a1a1a;
+    --color-border: #E2E0D8;
+    --color-card: #FAFAF8;
+    --color-card-foreground: #1A1A1A;
 
     /* Spacing */
     --spacing-xs: 0.5rem;
@@ -188,7 +188,7 @@ p {
 }
 
 .section-secondary {
-    background-color: rgba(245, 245, 245, 0.3);
+    background-color: rgba(237, 238, 233, 0.4);
 }
 
 [data-theme="dark"] .section-secondary {
@@ -197,14 +197,12 @@ p {
 
 .swiss-card {
     border: 1px solid var(--color-border);
-    background: rgba(255, 255, 255, 0.03);
-    /* Glass base */
+    background: var(--color-card);
     backdrop-filter: blur(10px);
     -webkit-backdrop-filter: blur(10px);
     padding: 1.5rem;
     border-radius: var(--radius-lg);
     transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
-    /* Bouncy transition */
     position: relative;
     overflow: hidden;
 }
@@ -244,18 +242,17 @@ p {
     padding: 0.5rem 1rem;
     font-size: 0.875rem;
     font-weight: 500;
-    /* Glassmorphism */
-    background: rgba(255, 255, 255, 0.03);
+    background: var(--color-card);
     backdrop-filter: blur(8px);
     -webkit-backdrop-filter: blur(8px);
     color: var(--color-foreground);
-    border: 1px solid rgba(255, 255, 255, 0.1);
+    border: 1px solid var(--color-border);
     border-radius: var(--radius-full);
     transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
     cursor: default;
     position: relative;
     overflow: hidden;
-    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.04);
 }
 
 [data-theme="dark"] .swiss-pill {
@@ -316,7 +313,7 @@ p {
     left: 0;
     right: 0;
     z-index: 50;
-    background-color: rgba(255, 255, 255, 0.95);
+    background-color: rgba(244, 245, 240, 0.95);
     backdrop-filter: blur(10px);
     border-bottom: 1px solid var(--color-border);
     transition: all var(--transition-base);
@@ -1210,130 +1207,102 @@ p {
 }
 
 /* ========================================
-   LinkedIn Profile Section
+   LinkedIn Custom Badge
    ======================================== */
-.linkedin-card-wrapper {
+.linkedin-badge-wrapper {
     display: flex;
     justify-content: center;
     margin-top: 2rem;
 }
 
-.linkedin-card {
-    max-width: 400px;
-    width: 100%;
-    background-color: var(--color-card);
-    border: 1px solid var(--color-border);
-    border-radius: var(--radius-lg);
-    overflow: hidden;
-    transition: all var(--transition-base);
-    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
-}
-
-.linkedin-card:hover {
-    transform: translateY(-4px);
-    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
-}
-
-.linkedin-header {
-    background: linear-gradient(135deg, #0077b5, #005582);
-    padding: 1.5rem;
-    display: flex;
-    justify-content: flex-end;
-}
-
-.linkedin-logo {
-    height: 32px;
-    width: auto;
-    filter: brightness(0) invert(1);
-}
-
-.linkedin-profile {
-    padding: 2rem 1.5rem 1.5rem;
+.linkedin-custom-badge {
     display: flex;
     flex-direction: column;
+    width: 100%;
+    max-width: 480px;
+    background: var(--color-card);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    text-decoration: none;
+    overflow: hidden;
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+}
+
+.linkedin-custom-badge:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 32px rgba(10, 102, 194, 0.15);
+    border-color: #0a66c2;
+}
+
+.linkedin-badge-header {
+    display: flex;
     align-items: center;
-    text-align: center;
-    gap: 1rem;
+    gap: 1.25rem;
+    padding: 1.5rem;
 }
 
 .linkedin-avatar {
-    width: 80px;
-    height: 80px;
+    flex-shrink: 0;
+}
+
+.linkedin-avatar img {
+    width: 72px;
+    height: 72px;
     border-radius: 50%;
-    background: linear-gradient(135deg, var(--color-primary), var(--color-primary-hover));
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    margin-top: -60px;
-    border: 4px solid var(--color-card);
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
-}
-
-.avatar-placeholder {
-    font-size: 1.5rem;
-    font-weight: 700;
-    color: white;
-    letter-spacing: -0.025em;
-}
-
-.profile-photo {
-    width: 100%;
-    height: 100%;
     object-fit: cover;
-    border-radius: 50%;
+    border: 3px solid #0a66c2;
 }
 
 .linkedin-info {
-    width: 100%;
+    flex: 1;
+    min-width: 0;
 }
 
 .linkedin-name {
-    font-size: 1.25rem;
-    font-weight: 600;
+    font-family: var(--font-display);
+    font-size: 1.2rem;
+    font-weight: 700;
     color: var(--color-foreground);
-    margin-bottom: 0.5rem;
+    margin-bottom: 0.25rem;
+    line-height: 1.3;
 }
 
-.linkedin-title {
+.linkedin-headline {
     font-size: 0.875rem;
     color: var(--color-muted-foreground);
-    margin-bottom: 0.5rem;
-    line-height: 1.5;
+    line-height: 1.4;
 }
 
-.linkedin-description {
+.linkedin-badge-footer {
+    display: flex;
+    align-items: center;
+    gap: 0.625rem;
+    padding: 0.875rem 1.5rem;
+    background: #0a66c2;
+    color: #ffffff;
     font-size: 0.875rem;
-    color: var(--color-muted-foreground);
-    line-height: 1.5;
-}
-
-.btn-linkedin {
-    margin: 0 1.5rem 1.5rem;
-    background-color: transparent;
-    color: #0077b5;
-    border: 2px solid #0077b5;
     font-weight: 600;
-    padding: 0.625rem 1.5rem;
-    border-radius: var(--radius-full);
-    transition: all var(--transition-base);
+    transition: background-color 0.3s ease;
 }
 
-.btn-linkedin:hover {
-    background-color: #0077b5;
-    color: white;
-    transform: translateY(-2px);
-    box-shadow: 0 4px 12px rgba(0, 119, 181, 0.3);
+.linkedin-custom-badge:hover .linkedin-badge-footer {
+    background: #004182;
 }
 
-[data-theme="dark"] .btn-linkedin {
-    color: #4db8ff;
-    border-color: #4db8ff;
+.linkedin-logo {
+    flex-shrink: 0;
+    color: #ffffff;
 }
 
-[data-theme="dark"] .btn-linkedin:hover {
-    background-color: #0077b5;
-    border-color: #0077b5;
-    color: white;
+.linkedin-arrow {
+    margin-left: auto;
+    font-size: 1.125rem;
+    transition: transform 0.3s ease;
+}
+
+.linkedin-custom-badge:hover .linkedin-arrow {
+    transform: translateX(4px);
 }
 
 /* ========================================
