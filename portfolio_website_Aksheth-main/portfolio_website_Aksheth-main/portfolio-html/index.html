@@ -1,0 +1,901 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Cheela Aksheth Kumar - Backend / AI & Machine Learning Software Engineering Intern | Python, FastAPI, React, PostgreSQL, Docker">
+    <title>Cheela Aksheth Kumar — Backend & AI/ML Software Engineering Intern</title>
+    <link rel="icon" type="image/svg+xml"
+        href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23111318'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23ffffff' font-family='sans-serif' font-weight='800' font-size='18'%3EA%3C/text%3E%3C/svg%3E">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Subtle SVG Grain Filter Definition -->
+    <svg class="svg-defs" aria-hidden="true" width="0" height="0">
+        <defs>
+            <filter id="grain-noise" x="0%" y="0%" width="100%" height="100%">
+                <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" stitchTiles="stitch" />
+                <feColorMatrix type="matrix"
+                    values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 0.28 0" />
+            </filter>
+        </defs>
+    </svg>
+
+    <!-- Header / Navigation -->
+    <header class="site-header" id="top">
+        <div class="container nav-inner">
+            <a href="#hero" class="brand-signature" aria-label="Aksheth Kumar Home">
+                <span>Aksheth</span>
+            </a>
+
+            <nav class="nav-menu" aria-label="Primary Navigation">
+                <a href="#hero" class="nav-link active" data-section="hero">
+                    <span>Home</span>
+                    <svg class="nav-oval" viewBox="0 0 92 40" fill="none" aria-hidden="true">
+                        <ellipse cx="46" cy="20" rx="43" ry="16" stroke="#2557F6" stroke-width="1.6"
+                            transform="rotate(-3 46 20)" />
+                    </svg>
+                </a>
+                <a href="#projects" class="nav-link" data-section="projects">
+                    <span>Work</span>
+                    <svg class="nav-oval" viewBox="0 0 92 40" fill="none" aria-hidden="true">
+                        <ellipse cx="46" cy="20" rx="43" ry="16" stroke="#2557F6" stroke-width="1.6"
+                            transform="rotate(-3 46 20)" />
+                    </svg>
+                </a>
+                <a href="#services" class="nav-link" data-section="services">
+                    <span>Skills</span>
+                    <svg class="nav-oval" viewBox="0 0 92 40" fill="none" aria-hidden="true">
+                        <ellipse cx="46" cy="20" rx="43" ry="16" stroke="#2557F6" stroke-width="1.6"
+                            transform="rotate(-3 46 20)" />
+                    </svg>
+                </a>
+                <a href="#credentials" class="nav-link" data-section="credentials">
+                    <span>Credentials</span>
+                    <svg class="nav-oval" viewBox="0 0 116 40" fill="none" aria-hidden="true">
+                        <ellipse cx="58" cy="20" rx="54" ry="16" stroke="#2557F6" stroke-width="1.6"
+                            transform="rotate(-2 58 20)" />
+                    </svg>
+                </a>
+                <a href="#contact" class="nav-link" data-section="contact">
+                    <span>Contact</span>
+                    <svg class="nav-oval" viewBox="0 0 100 40" fill="none" aria-hidden="true">
+                        <ellipse cx="50" cy="20" rx="47" ry="16" stroke="#2557F6" stroke-width="1.6"
+                            transform="rotate(-2 50 20)" />
+                    </svg>
+                </a>
+            </nav>
+
+            <div class="nav-actions">
+                <a href="#contact" class="btn-outline-sm">
+                    <span>Let's Talk</span>
+                    <svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true">
+                        <path d="M2.5 9.5L9.5 2.5M9.5 2.5H4M9.5 2.5V8" stroke="currentColor" stroke-width="1.5"
+                            stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                </a>
+                <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle menu" aria-expanded="false">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Drawer -->
+        <div class="mobile-drawer" id="mobileDrawer">
+            <a href="#hero" class="mobile-link">Home</a>
+            <a href="#projects" class="mobile-link">Work</a>
+            <a href="#services" class="mobile-link">Skills</a>
+            <a href="#credentials" class="mobile-link">Credentials</a>
+            <a href="#contact" class="mobile-link">Contact</a>
+            <a href="Resume.pdf" class="mobile-link highlight" download="Cheela_Aksheth_Kumar_Resume.pdf">Download Resume ↗</a>
+        </div>
+    </header>
+
+    <main>
+        <!-- HERO + INTRO BIO SECTION -->
+        <section class="hero-wrapper" id="hero">
+            <!-- Top-right & bottom-center grainy cobalt stipple auras -->
+            <div class="aura-blob aura-hero-right" aria-hidden="true"></div>
+            <div class="aura-blob aura-hero-bottom" aria-hidden="true"></div>
+
+            <div class="container hero-top-grid">
+                <!-- Left Headline Column -->
+                <div class="hero-headline-col reveal">
+                    <h1 class="hero-display">
+                        <span class="line-dark">Full-Stack</span>
+                        <span class="line-blue">AI Coder &amp;</span>
+                        <span class="line-dark">
+                            more
+                            <svg class="sparkle-icon" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+                                <path
+                                    d="M18 1C19.2 12.2 23.8 16.8 35 18C23.8 19.2 19.2 23.8 18 35C16.8 23.8 12.2 19.2 1 18C12.2 16.8 16.8 12.2 18 1Z"
+                                    fill="#2557F6" />
+                            </svg>
+                        </span>
+                    </h1>
+
+                    <div class="hero-cta-row">
+                        <a href="#contact" class="btn-cobalt">
+                            <span>Let's Talk</span>
+                            <svg width="13" height="13" viewBox="0 0 12 12" fill="none" aria-hidden="true">
+                                <path d="M2.5 9.5L9.5 2.5M9.5 2.5H4M9.5 2.5V8" stroke="currentColor" stroke-width="1.6"
+                                    stroke-linecap="round" stroke-linejoin="round" />
+                            </svg>
+                        </a>
+                        <a href="Resume.pdf" class="btn-ghost-link" download="Cheela_Aksheth_Kumar_Resume.pdf">
+                            Resume PDF ↗
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Right Tilted Portrait Stage -->
+                <div class="hero-portrait-col reveal delay-1">
+                    <!-- Circular Stamp Badge -->
+                    <div class="stamp-circle" aria-hidden="true">
+                        <span>BACKEND &amp; AI</span>
+                        <strong>INTERN</strong>
+                    </div>
+
+                    <!-- Decorative Blue Loops behind & around frame -->
+                    <svg class="portrait-loops" viewBox="0 0 420 440" fill="none" aria-hidden="true">
+                        <path
+                            d="M28 190C10 218 42 252 68 232C94 212 62 175 38 205C14 235 45 278 72 258"
+                            stroke="#2557F6" stroke-width="1.5" stroke-linecap="round" />
+                        <path
+                            d="M352 290C382 280 398 316 370 336C342 356 320 325 344 308C370 290 402 330 374 364"
+                            stroke="#2557F6" stroke-width="1.5" stroke-linecap="round" />
+                        <path
+                            d="M110 388C135 415 178 408 184 382C190 356 154 352 146 378C138 404 176 426 218 408"
+                            stroke="#2557F6" stroke-width="1.5" stroke-linecap="round" />
+                    </svg>
+
+                    <div class="portrait-card-tilt">
+                        <div class="portrait-card-bg">
+                            <span class="card-plus" aria-hidden="true">+</span>
+                        </div>
+                        <div class="portrait-frame">
+                            <img src="profile-photo.jpg" alt="Cheela Aksheth Kumar portrait">
+                            <div class="portrait-vignette"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Lower Bio Section inside Hero -->
+            <div class="container hero-bio-block reveal delay-2">
+                <div class="bio-left">
+                    <p class="hi-label">HI, I'M <span class="wave" aria-hidden="true">👋</span></p>
+                    <h2 class="bio-name">Cheela Aksheth Kumar</h2>
+                    <p class="bio-copy">
+                        I'm a <span class="u-accent">Backend &amp; AI/ML engineer</span> in a dual-degree program
+                        (<span class="u-accent">B.Tech JNTUH → MSc BTH Sweden</span>), shipping end-to-end systems
+                        with Python, FastAPI, React, and PostgreSQL from Secunderabad, India.
+                    </p>
+
+                    <div class="follow-row">
+                        <span class="follow-label">Follow Me</span>
+                        <div class="social-circles">
+                            <a href="https://github.com/akshethkumar0709" target="_blank" rel="noopener noreferrer"
+                                class="social-circle" aria-label="GitHub" title="GitHub">GH</a>
+                            <a href="https://in.linkedin.com/in/cheela-aksheth-kumar-9a808730b" target="_blank"
+                                rel="noopener noreferrer" class="social-circle" aria-label="LinkedIn"
+                                title="LinkedIn">In</a>
+                            <a href="mailto:akshethkumar0709@gmail.com" class="social-circle" aria-label="Email"
+                                title="Email">@</a>
+                            <a href="Resume.pdf" download="Cheela_Aksheth_Kumar_Resume.pdf" class="social-circle"
+                                aria-label="Download Resume" title="Download Resume">CV</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bio-right">
+                    <a href="#contact" class="scallop-badge badge-cobalt" aria-label="I'm ready to talk">
+                        <svg class="scallop-svg" viewBox="0 0 140 140" aria-hidden="true">
+                            <path
+                                d="M70 4L78.4 13.5L90.2 8.2L94.6 20.1L107.6 19.6L107.2 32.3L119.5 36.7L114.2 48.3L124.2 56.5L114.9 65.2L121.2 76.5L109.1 81.2L110.8 94.1L97.8 94.1L94.4 106.7L82.2 101.9L74.4 112.4L64.8 103.6L53.7 110.5L48.1 98.7L35.4 100.8L34.7 87.9L22.1 85.1L26.5 72.9L15.6 65.5L24.2 55.6L16.7 44.8L28.5 38.9L25.6 26.2L38.4 25.1L40.5 12.2L52.9 16.4L60.2 5.4L70 13.6Z"
+                                fill="#2557F6" />
+                        </svg>
+                        <span class="scallop-text">
+                            I'M<br>READY TO TALK
+                            <svg width="14" height="14" viewBox="0 0 12 12" fill="none" aria-hidden="true">
+                                <path d="M2.5 9.5L9.5 2.5M9.5 2.5H4M9.5 2.5V8" stroke="currentColor" stroke-width="1.6"
+                                    stroke-linecap="round" stroke-linejoin="round" />
+                            </svg>
+                        </span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- STATS STRIP -->
+        <section class="stats-strip" aria-label="Engineering Highlights">
+            <div class="container stats-grid">
+                <div class="stat-item reveal">
+                    <span class="stat-num">15+</span>
+                    <span class="stat-label">AILOS REST API Endpoints</span>
+                </div>
+                <div class="stat-item reveal delay-1">
+                    <span class="stat-num">151/151</span>
+                    <span class="stat-label">Readiness Checks Passed</span>
+                </div>
+                <div class="stat-item reveal delay-2">
+                    <span class="stat-num">21</span>
+                    <span class="stat-label">Pytest Integration Tests</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- SERVICES / CAPABILITIES SECTION -->
+        <section class="services-section" id="services">
+            <div class="aura-blob aura-services-left" aria-hidden="true"></div>
+
+            <div class="container">
+                <div class="section-header-row reveal">
+                    <h2 class="section-heading">
+                        All kind of coding<br>solutions.
+                    </h2>
+                    <button type="button" class="btn-cobalt-sm" id="toggleTechMatrixBtn" aria-expanded="false">
+                        <span>Explore All</span>
+                        <svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true">
+                            <path d="M2.5 9.5L9.5 2.5M9.5 2.5H4M9.5 2.5V8" stroke="currentColor" stroke-width="1.6"
+                                stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                    </button>
+                </div>
+
+                <div class="services-grid">
+                    <!-- Featured Blue Card -->
+                    <article class="service-card service-featured reveal">
+                        <div class="service-icon-box">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                                <rect x="3" y="4" width="18" height="6" rx="1.5" stroke="currentColor"
+                                    stroke-width="1.7" />
+                                <rect x="3" y="14" width="18" height="6" rx="1.5" stroke="currentColor"
+                                    stroke-width="1.7" />
+                                <circle cx="7" cy="7" r="1" fill="currentColor" />
+                                <circle cx="7" cy="17" r="1" fill="currentColor" />
+                            </svg>
+                        </div>
+                        <h3 class="service-title">Backend &amp; Distributed Systems.</h3>
+                        <p class="service-sub">APIs, async task pipelines &amp; authentication</p>
+                        <ul class="service-list">
+                            <li><span class="chk">✓</span> FastAPI &amp; Flask Microservices</li>
+                            <li><span class="chk">✓</span> PostgreSQL, Redis &amp; Neo4j</li>
+                            <li><span class="chk">✓</span> Celery Async Task Pipelines</li>
+                            <li><span class="chk">✓</span> JWT Auth &amp; Role-Based Access</li>
+                        </ul>
+                        <a href="#projects" class="card-arrow-btn" aria-label="View Backend Projects">
+                            <svg width="14" height="14" viewBox="0 0 12 12" fill="none">
+                                <path d="M2.5 9.5L9.5 2.5M9.5 2.5H4M9.5 2.5V8" stroke="currentColor" stroke-width="1.6"
+                                    stroke-linecap="round" stroke-linejoin="round" />
+                            </svg>
+                        </a>
+                    </article>
+
+                    <!-- Grey Card 2 -->
+                    <article class="service-card reveal delay-1">
+                        <div class="service-icon-box">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                                <path d="M8 7L3 12L8 17M16 7L21 12L16 17M13.5 5L10.5 19" stroke="currentColor"
+                                    stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                            </svg>
+                        </div>
+                        <h3 class="service-title">AI / ML &amp; Computer Vision.</h3>
+                        <p class="service-sub">Explainable pipelines &amp; intelligent scoring</p>
+                        <ul class="service-list">
+                            <li><span class="chk">✓</span> Dempster-Shafer Evidence Fusion</li>
+                            <li><span class="chk">✓</span> 10-Stage Explainable AI (XAI)</li>
+                            <li><span class="chk">✓</span> ChromaDB &amp; Knowledge Graphs</li>
+                            <li><span class="chk">✓</span> CCTV &amp; Risk Anomaly Detection</li>
+                        </ul>
+                        <a href="#projects" class="card-arrow-btn" aria-label="View AI Projects">
+                            <svg width="14" height="14" viewBox="0 0 12 12" fill="none">
+                                <path d="M2.5 9.5L9.5 2.5M9.5 2.5H4M9.5 2.5V8" stroke="currentColor" stroke-width="1.6"
+                                    stroke-linecap="round" stroke-linejoin="round" />
+                            </svg>
+                        </a>
+                    </article>
+
+                    <!-- Grey Card 3 -->
+                    <article class="service-card reveal delay-2">
+                        <div class="service-icon-box">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                                <path d="M12 3L3 8L12 13L21 8L12 3Z" stroke="currentColor" stroke-width="1.7"
+                                    stroke-linejoin="round" />
+                                <path d="M3 13L12 18L21 13" stroke="currentColor" stroke-width="1.7"
+                                    stroke-linecap="round" stroke-linejoin="round" />
+                                <path d="M3 17.5L12 22L21 17.5" stroke="currentColor" stroke-width="1.7"
+                                    stroke-linecap="round" stroke-linejoin="round" />
+                            </svg>
+                        </div>
+                        <h3 class="service-title">Full-Stack &amp; DevOps.</h3>
+                        <p class="service-sub">Real-time UI &amp; containerized deployment</p>
+                        <ul class="service-list">
+                            <li><span class="chk">✓</span> React.js, Vue.js &amp; Bootstrap</li>
+                            <li><span class="chk">✓</span> WebSocket &amp; Redis Pub/Sub</li>
+                            <li><span class="chk">✓</span> Docker, Gunicorn &amp; Nginx</li>
+                            <li><span class="chk">✓</span> Pytest Integration &amp; CI/CD</li>
+                        </ul>
+                        <a href="#projects" class="card-arrow-btn" aria-label="View Full-Stack Projects">
+                            <svg width="14" height="14" viewBox="0 0 12 12" fill="none">
+                                <path d="M2.5 9.5L9.5 2.5M9.5 2.5H4M9.5 2.5V8" stroke="currentColor" stroke-width="1.6"
+                                    stroke-linecap="round" stroke-linejoin="round" />
+                            </svg>
+                        </a>
+                    </article>
+                </div>
+
+                <!-- Expandable Full Tech Stack Matrix (revealed via "Explore All" button) -->
+                <div class="tech-matrix" id="techMatrix" hidden>
+                    <div class="tech-matrix-grid">
+                        <div class="tech-group">
+                            <h4>Languages</h4>
+                            <div class="pill-wrap">
+                                <span>Python</span><span>Java</span><span>C</span><span>JavaScript</span><span>SQL</span><span>R</span>
+                            </div>
+                        </div>
+                        <div class="tech-group">
+                            <h4>Frameworks &amp; Libraries</h4>
+                            <div class="pill-wrap">
+                                <span>FastAPI</span><span>Flask</span><span>React.js</span><span>Vue.js</span><span>Bootstrap</span>
+                            </div>
+                        </div>
+                        <div class="tech-group">
+                            <h4>Databases</h4>
+                            <div class="pill-wrap">
+                                <span>PostgreSQL</span><span>Redis</span><span>Neo4j</span><span>MySQL</span><span>SQLite</span>
+                            </div>
+                        </div>
+                        <div class="tech-group">
+                            <h4>Tools &amp; Platforms</h4>
+                            <div class="pill-wrap">
+                                <span>Git</span><span>Docker</span><span>Nginx</span><span>Celery</span><span>Pytest</span><span>Postman</span>
+                            </div>
+                        </div>
+                        <div class="tech-group">
+                            <h4>Concepts</h4>
+                            <div class="pill-wrap">
+                                <span>REST APIs</span><span>Microservices</span><span>WebSocket</span><span>OOP</span><span>DSA</span><span>JWT Authentication</span><span>CI/CD</span>
+                            </div>
+                        </div>
+                        <div class="tech-group">
+                            <h4>Languages Spoken</h4>
+                            <div class="pill-wrap">
+                                <span>English (Fluent)</span><span>Swedish (Elementary)</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SELECTED PROJECTS SECTION (Z-PATTERN) -->
+        <section class="projects-section" id="projects">
+            <div class="container">
+                <div class="section-header-row reveal">
+                    <h2 class="section-heading with-arrow">
+                        Explore My Top<br>
+                        <span class="heading-arrow-wrap">
+                            Creations
+                            <svg class="curved-arrow-dark" viewBox="0 0 64 34" fill="none" aria-hidden="true">
+                                <path d="M4 16C18 4 36 4 30 18C26 27 16 20 24 12C33 4 48 14 58 26"
+                                    stroke="#111318" stroke-width="1.6" stroke-linecap="round" />
+                                <path d="M51 26L59 27L58 19" stroke="#111318" stroke-width="1.6"
+                                    stroke-linecap="round" stroke-linejoin="round" />
+                            </svg>
+                        </span>
+                    </h2>
+
+                    <a href="https://github.com/akshethkumar0709" target="_blank" rel="noopener noreferrer"
+                        class="btn-cobalt-sm">
+                        <span>Explore All</span>
+                        <svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true">
+                            <path d="M2.5 9.5L9.5 2.5M9.5 2.5H4M9.5 2.5V8" stroke="currentColor" stroke-width="1.6"
+                                stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                    </a>
+                </div>
+
+                <!-- Project 1: Text Left, Visual Right -->
+                <article class="project-row reveal">
+                    <div class="project-info">
+                        <span class="project-cat">AI Learning Platform • AICTE</span>
+                        <h3 class="project-title">AI Learning<br>Organisation System.</h3>
+                        <p class="project-desc">
+                            Full-stack AI learning platform converting PDFs, audio, and video into structured notes,
+                            SM-2 flashcards, and quizzes via async FastAPI + Celery pipelines, Neo4j knowledge graphs,
+                            and ChromaDB semantic search across 15+ REST endpoints.
+                        </p>
+                        <div class="project-pills">
+                            <span>FastAPI</span>
+                            <span>React.js</span>
+                            <span>Neo4j</span>
+                            <span>Celery</span>
+                            <span>Docker</span>
+                        </div>
+                        <div class="project-actions">
+                            <a href="https://github.com/akshethkumar0709/AICTE-Batch-2-AI-Learning-Organisation-System"
+                                target="_blank" rel="noopener noreferrer" class="circle-arrow-link"
+                                aria-label="Open AILOS on GitHub">
+                                <svg width="16" height="16" viewBox="0 0 12 12" fill="none">
+                                    <path d="M2.5 9.5L9.5 2.5M9.5 2.5H4M9.5 2.5V8" stroke="currentColor"
+                                        stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                                </svg>
+                            </a>
+                            <button type="button" class="btn-case-study" data-project="ailos">Architecture ↗</button>
+                        </div>
+                    </div>
+
+                    <div class="project-visual">
+                        <div class="mockup-stage stage-grain-blue">
+                            <div class="ui-mockup ui-ailos">
+                                <div class="ui-topbar">
+                                    <span class="ui-dots"><i></i><i></i><i></i></span>
+                                    <span class="ui-url">ailos.engine / knowledge-graph</span>
+                                    <span class="ui-badge-live">6 Containers</span>
+                                </div>
+                                <div class="ui-ailos-body">
+                                    <div class="ui-headline-block">
+                                        <span class="ui-kicker">ASYNC INGESTION PIPELINE</span>
+                                        <h4>KNOWLEDGE<br>GRAPH STUDIO</h4>
+                                        <div class="ui-mini-bars">
+                                            <span>PDF / Audio</span>
+                                            <span>ChromaDB</span>
+                                            <span>SM-2 Deck</span>
+                                        </div>
+                                    </div>
+                                    <div class="ui-graph-panel">
+                                        <svg viewBox="0 0 180 120" fill="none" aria-hidden="true">
+                                            <line x1="40" y1="30" x2="95" y2="55" stroke="#53A8FF" stroke-opacity="0.6" />
+                                            <line x1="95" y1="55" x2="145" y2="28" stroke="#53A8FF" stroke-opacity="0.6" />
+                                            <line x1="95" y1="55" x2="135" y2="95" stroke="#53A8FF" stroke-opacity="0.6" />
+                                            <line x1="40" y1="88" x2="95" y2="55" stroke="#53A8FF" stroke-opacity="0.6" />
+                                            <circle cx="40" cy="30" r="10" fill="#2557F6" stroke="#93C5FD" />
+                                            <circle cx="95" cy="55" r="14" fill="#38BDF8" />
+                                            <circle cx="145" cy="28" r="9" fill="#1E3A8A" stroke="#60A5FA" />
+                                            <circle cx="135" cy="95" r="11" fill="#2557F6" stroke="#93C5FD" />
+                                            <circle cx="40" cy="88" r="8" fill="#1E3A8A" stroke="#60A5FA" />
+                                        </svg>
+                                        <div class="ui-metric-strip">
+                                            <div><strong>15+</strong><span>Endpoints</span></div>
+                                            <div><strong>WS</strong><span>Redis Pub/Sub</span></div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 2: Visual Left, Text Right -->
+                <article class="project-row project-row-reverse reveal">
+                    <div class="project-visual">
+                        <div class="mockup-stage stage-grain-blue-alt">
+                            <div class="ui-mockup ui-shield">
+                                <div class="ui-topbar">
+                                    <span class="ui-dots"><i></i><i></i><i></i></span>
+                                    <span class="ui-url">digitalshield.ai / xai-fusion</span>
+                                    <span class="ui-badge-live green">151/151 Checks</span>
+                                </div>
+                                <div class="ui-shield-grid">
+                                    <div class="ui-shield-card hero-card">
+                                        <span class="ui-kicker">DEMPSTER-SHAFER FUSION</span>
+                                        <h4>Railway<br>Surveillance<br>Prototype</h4>
+                                        <span class="ui-chip">Explainability Layer</span>
+                                    </div>
+                                    <div class="ui-shield-stack">
+                                        <div class="ui-stat-card">
+                                            <span class="label">Coverage</span>
+                                            <strong>300+ Trains · 49 Stations</strong>
+                                        </div>
+                                        <div class="ui-stat-card accent">
+                                            <span class="label">Anomaly Rules &amp; Alerts</span>
+                                            <strong>11 Rules · RBAC · WebSocket</strong>
+                                            <div class="ui-mini-bars">
+                                                <i style="height: 45%"></i>
+                                                <i style="height: 75%"></i>
+                                                <i style="height: 58%"></i>
+                                                <i style="height: 92%"></i>
+                                                <i style="height: 80%"></i>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project-info">
+                        <span class="project-cat">AI Surveillance &amp; Risk Fusion</span>
+                        <h3 class="project-title">Digital Shield —<br>Railway Surveillance.</h3>
+                        <p class="project-desc">
+                            Railway surveillance prototype combining CCTV anomaly detection and ticket-booking pattern
+                            analysis across 300+ trains and 49 stations using Dempster-Shafer evidence fusion with 11
+                            weighted rules, an explainability layer, RBAC, and WebSocket alerts.
+                        </p>
+                        <div class="project-pills">
+                            <span>Python</span>
+                            <span>FastAPI</span>
+                            <span>React.js</span>
+                            <span>PostgreSQL</span>
+                            <span>Redis</span>
+                            <span>Docker</span>
+                        </div>
+                        <div class="project-actions">
+                            <a href="https://github.com/akshethkumar0709/DigitalShield" target="_blank"
+                                rel="noopener noreferrer" class="circle-arrow-link"
+                                aria-label="Open DigitalShield on GitHub">
+                                <svg width="16" height="16" viewBox="0 0 12 12" fill="none">
+                                    <path d="M2.5 9.5L9.5 2.5M9.5 2.5H4M9.5 2.5V8" stroke="currentColor"
+                                        stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                                </svg>
+                            </a>
+                            <button type="button" class="btn-case-study" data-project="digitalshield">Architecture ↗</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 3: Text Left, Visual Right -->
+                <article class="project-row reveal">
+                    <div class="project-info">
+                        <span class="project-cat">Real-Time Emergency Response</span>
+                        <h3 class="project-title">Women Safety<br>Smart Alert System.</h3>
+                        <p class="project-desc">
+                            Modular Flask emergency response platform delivering sub-second GPS SOS dispatch,
+                            5-factor dynamic risk triage, and 3-priority Celery + Redis queues backed by JWT auth,
+                            Gunicorn/Nginx SSL, and 21 Pytest integration tests.
+                        </p>
+                        <div class="project-pills">
+                            <span>Flask</span>
+                            <span>Celery</span>
+                            <span>Redis</span>
+                            <span>SQLAlchemy</span>
+                            <span>Pytest</span>
+                        </div>
+                        <div class="project-actions">
+                            <a href="https://github.com/akshethkumar0709/Women-Safety-Smart-Alert-System"
+                                target="_blank" rel="noopener noreferrer" class="circle-arrow-link"
+                                aria-label="Open Women Safety Smart Alert System on GitHub">
+                                <svg width="16" height="16" viewBox="0 0 12 12" fill="none">
+                                    <path d="M2.5 9.5L9.5 2.5M9.5 2.5H4M9.5 2.5V8" stroke="currentColor"
+                                        stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                                </svg>
+                            </a>
+                            <button type="button" class="btn-case-study" data-project="womensafety">Architecture ↗</button>
+                        </div>
+                    </div>
+
+                    <div class="project-visual">
+                        <div class="mockup-stage stage-grain-blue">
+                            <div class="ui-mockup ui-sos">
+                                <div class="ui-topbar">
+                                    <span class="ui-dots"><i></i><i></i><i></i></span>
+                                    <span class="ui-url">sos-triage.app / dispatch</span>
+                                    <span class="ui-badge-live">Sub-Second SOS</span>
+                                </div>
+                                <div class="ui-sos-body">
+                                    <h4>5-Factor Risk Triage<br>for Real-Time Safety</h4>
+                                    <p>Location proximity · Time-of-day · Alert frequency · Escalation queues</p>
+                                    <div class="ui-sos-metrics">
+                                        <div class="sos-pill">
+                                            <span>Priority Queues</span>
+                                            <strong>3 Celery Workers</strong>
+                                        </div>
+                                        <div class="sos-pill">
+                                            <span>Verification</span>
+                                            <strong>21/21 Pytest Pass</strong>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- COBALT BLUE BAND: EDUCATION, CERTIFICATIONS & TECH TICKER -->
+        <section class="blue-band" id="credentials">
+            <div class="container">
+                <div class="blue-band-header reveal">
+                    <h2 class="section-heading light with-arrow">
+                        Experience,<br>
+                        <span class="heading-arrow-wrap">
+                            Education &amp; Certs
+                            <svg class="curved-arrow-light" viewBox="0 0 64 34" fill="none" aria-hidden="true">
+                                <path d="M4 16C18 4 36 4 30 18C26 27 16 20 24 12C33 4 48 14 58 26"
+                                    stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" />
+                                <path d="M51 26L59 27L58 19" stroke="#FFFFFF" stroke-width="1.6"
+                                    stroke-linecap="round" stroke-linejoin="round" />
+                            </svg>
+                        </span>
+                    </h2>
+
+                    <a href="Resume.pdf" download="Cheela_Aksheth_Kumar_Resume.pdf" class="btn-glass-sm">
+                        <span>Resume PDF</span>
+                        <svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true">
+                            <path d="M2.5 9.5L9.5 2.5M9.5 2.5H4M9.5 2.5V8" stroke="currentColor" stroke-width="1.5"
+                                stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                    </a>
+                </div>
+
+                <div class="blue-cards-grid">
+                    <!-- Left Glass Card: Experience -->
+                    <article class="glass-card reveal">
+                        <div>
+                            <span class="glass-kicker">EXPERIENCE</span>
+                            <div class="timeline-stack">
+                                <div class="timeline-entry">
+                                    <div class="timeline-head">
+                                        <strong>AI Internship — AICTE, Edunet Foundation &amp; IBM SkillsBuild</strong>
+                                        <span>May–Jun 2026</span>
+                                    </div>
+                                    <p>
+                                        Completed a 6-week AI training program from ML fundamentals to deployment.
+                                        Shipped AILOS capstone with 15+ REST APIs, Celery/Redis async pipelines, and JWT auth.
+                                    </p>
+                                    <button type="button" class="exp-cert-link" data-cert="aicte">
+                                        View Internship Certificate ↗
+                                    </button>
+                                </div>
+                                <div class="timeline-entry">
+                                    <div class="timeline-head">
+                                        <strong>Coordinator, Coding Club — JNTUH College of Engineering</strong>
+                                        <span>Aug 2026 – Present</span>
+                                    </div>
+                                    <p>
+                                        Coordinate technical events and peer-learning initiatives for the Computer Science
+                                        student community in Hyderabad.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="glass-card-footer">
+                            <div class="glass-meta">
+                                <strong>Hands-On Engineering &amp; Leadership</strong>
+                                <span>Remote / India · Hyderabad, India</span>
+                            </div>
+                            <img src="profile-photo.jpg" alt="Cheela Aksheth Kumar" class="mini-avatar">
+                        </div>
+                    </article>
+
+                    <!-- Right Glass Card: Dual-Degree Education -->
+                    <article class="glass-card reveal delay-1">
+                        <div>
+                            <span class="glass-kicker">DUAL-DEGREE EDUCATION</span>
+                            <div class="timeline-stack">
+                                <div class="timeline-entry">
+                                    <div class="timeline-head">
+                                        <strong>MSc in Software Engineering — BTH, Sweden</strong>
+                                        <span>2027–2029 (Expected)</span>
+                                    </div>
+                                    <p>
+                                        Blekinge Institute of Technology · Dual-degree progression following B.Tech at JNTUH.
+                                    </p>
+                                </div>
+                                <div class="timeline-entry">
+                                    <div class="timeline-head">
+                                        <strong>B.Tech in Computer Science &amp; Engineering — JNTUH</strong>
+                                        <span>2024–2027</span>
+                                    </div>
+                                    <p>
+                                        Coursework: Data Structures, Algorithms, OOP, Database Management Systems (DBMS),
+                                        Operating Systems, Computer Networks.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="glass-card-footer">
+                            <div class="glass-meta">
+                                <strong>Languages Spoken</strong>
+                                <span>English (Fluent) · Swedish (Elementary)</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- Full-width Certifications Strip inside Blue Band -->
+                <div class="certs-strip-card reveal">
+                    <div class="certs-strip-head">
+                        <span class="glass-kicker">VERIFIED CERTIFICATIONS</span>
+                        <span class="certs-count">4 Credentials</span>
+                    </div>
+                    <div class="cert-actions-list certs-five">
+                        <button type="button" class="cert-pill-btn" data-cert="ibm">
+                            <span>Artificial Intelligence Fundamentals — IBM (2026)</span>
+                            <em>View ↗</em>
+                        </button>
+                        <a href="https://www.credly.com/badges/d4ade117-5ece-44e2-95f1-ba12506aa443"
+                            target="_blank" rel="noopener noreferrer" class="cert-pill-btn">
+                            <span>IBM AI Credly Verified Badge</span>
+                            <em>Verify ↗</em>
+                        </a>
+                        <button type="button" class="cert-pill-btn" data-cert="aicte">
+                            <span>AI Internship Certificate — AICTE, Edunet &amp; IBM SkillsBuild (2026)</span>
+                            <em>View ↗</em>
+                        </button>
+                        <button type="button" class="cert-pill-btn" data-cert="python">
+                            <span>Programming in Python — Meta (Coursera)</span>
+                            <em>View ↗</em>
+                        </button>
+                        <button type="button" class="cert-pill-btn" data-cert="backend">
+                            <span>Introduction to Back-End Development — Meta (Coursera)</span>
+                            <em>View ↗</em>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Horizontal Tech Ticker matching Reference's bottom brand strip -->
+            <div class="tech-ticker" aria-label="Core Technologies">
+                <div class="ticker-track">
+                    <span class="t-serif">Python</span>
+                    <span class="t-dot">·</span>
+                    <span class="t-bold">FastAPI</span>
+                    <span class="t-dot">·</span>
+                    <span class="t-italic">PostgreSQL</span>
+                    <span class="t-dot">·</span>
+                    <span class="t-bold">React.js</span>
+                    <span class="t-dot">·</span>
+                    <span class="t-serif">Docker</span>
+                    <span class="t-dot">·</span>
+                    <span class="t-bold">Redis</span>
+                    <span class="t-dot">·</span>
+                    <span class="t-italic">Neo4j</span>
+                    <span class="t-dot">·</span>
+                    <span class="t-bold">Celery</span>
+                    <span class="t-dot">·</span>
+                    <span class="t-serif">Prometheus</span>
+                    <span class="t-dot">·</span>
+                    <span class="t-bold">Pytest</span>
+                    <span class="t-dot">·</span>
+                    <!-- Duplicate for seamless loop -->
+                    <span class="t-serif">Python</span>
+                    <span class="t-dot">·</span>
+                    <span class="t-bold">FastAPI</span>
+                    <span class="t-dot">·</span>
+                    <span class="t-italic">PostgreSQL</span>
+                    <span class="t-dot">·</span>
+                    <span class="t-bold">React.js</span>
+                    <span class="t-dot">·</span>
+                    <span class="t-serif">Docker</span>
+                    <span class="t-dot">·</span>
+                    <span class="t-bold">Redis</span>
+                    <span class="t-dot">·</span>
+                    <span class="t-italic">Neo4j</span>
+                    <span class="t-dot">·</span>
+                    <span class="t-bold">Celery</span>
+                    <span class="t-dot">·</span>
+                    <span class="t-serif">Prometheus</span>
+                    <span class="t-dot">·</span>
+                    <span class="t-bold">Pytest</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- ANYTHING IN MIND? LET'S TALK SECTION -->
+        <section class="talk-section" id="contact">
+            <div class="container talk-inner reveal">
+                <h2 class="talk-heading">
+                    Anything in Mind?<br>Let's Talk
+                </h2>
+
+                <div class="talk-stage">
+                    <!-- Left Blue Loop Scribble -->
+                    <svg class="talk-loop talk-loop-left" viewBox="0 0 180 110" fill="none" aria-hidden="true">
+                        <path
+                            d="M12 96C34 50 74 26 88 50C102 74 62 94 54 66C46 38 96 14 126 36C152 55 124 84 114 58C104 32 146 16 172 34"
+                            stroke="#2557F6" stroke-width="1.6" stroke-linecap="round" />
+                    </svg>
+
+                    <!-- Black Scalloped CTA Badge -->
+                    <button type="button" class="scallop-badge badge-black" id="openContactModalBtn"
+                        aria-label="Open contact options">
+                        <svg class="scallop-svg" viewBox="0 0 140 140" aria-hidden="true">
+                            <path
+                                d="M70 4L78.4 13.5L90.2 8.2L94.6 20.1L107.6 19.6L107.2 32.3L119.5 36.7L114.2 48.3L124.2 56.5L114.9 65.2L121.2 76.5L109.1 81.2L110.8 94.1L97.8 94.1L94.4 106.7L82.2 101.9L74.4 112.4L64.8 103.6L53.7 110.5L48.1 98.7L35.4 100.8L34.7 87.9L22.1 85.1L26.5 72.9L15.6 65.5L24.2 55.6L16.7 44.8L28.5 38.9L25.6 26.2L38.4 25.1L40.5 12.2L52.9 16.4L60.2 5.4L70 13.6Z"
+                                fill="#111318" />
+                        </svg>
+                        <span class="scallop-text">
+                            I'M<br>READY TO TALK
+                            <svg width="14" height="14" viewBox="0 0 12 12" fill="none" aria-hidden="true">
+                                <path d="M2.5 9.5L9.5 2.5M9.5 2.5H4M9.5 2.5V8" stroke="currentColor" stroke-width="1.6"
+                                    stroke-linecap="round" stroke-linejoin="round" />
+                            </svg>
+                        </span>
+                    </button>
+
+                    <!-- Right Blue Loop Scribble -->
+                    <svg class="talk-loop talk-loop-right" viewBox="0 0 180 110" fill="none" aria-hidden="true">
+                        <path
+                            d="M168 96C146 50 106 26 92 50C78 74 118 94 126 66C134 38 84 14 54 36C28 55 56 84 66 58C76 32 34 16 8 34"
+                            stroke="#2557F6" stroke-width="1.6" stroke-linecap="round" />
+                    </svg>
+                </div>
+
+                <p class="talk-sub">
+                    Seeking Backend or AI/ML Software Engineering internship opportunities to contribute to production
+                    systems alongside experienced engineers.
+                </p>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <div class="aura-blob aura-footer-left" aria-hidden="true"></div>
+
+        <div class="container footer-top">
+            <div class="footer-brand-col">
+                <div class="footer-logo-row">
+                    <span class="monogram-box">A</span>
+                    <span class="brand-signature small">Aksheth</span>
+                </div>
+                <p class="footer-tagline">
+                    Today, build reliable<br>backend &amp; AI systems<br>with precision.
+                </p>
+                <p class="footer-address">
+                    Secunderabad, Telangana, India · JNTUH → BTH Sweden<br>
+                    <a href="mailto:akshethkumar0709@gmail.com">akshethkumar0709@gmail.com</a>
+                </p>
+            </div>
+
+            <div class="footer-action-col">
+                <label class="newsletter-label" for="quickEmailInput">Copy Email or Reach Out</label>
+                <div class="newsletter-bar">
+                    <input type="text" id="quickEmailInput" value="akshethkumar0709@gmail.com" readonly
+                        aria-label="Email address">
+                    <button type="button" id="copyEmailBtn" class="newsletter-submit" aria-label="Copy email">
+                        Copy
+                    </button>
+                </div>
+                <span class="copy-toast" id="copyToast" role="status" aria-live="polite"></span>
+
+                <div class="social-circles">
+                    <a href="https://github.com/akshethkumar0709" target="_blank" rel="noopener noreferrer"
+                        class="social-circle" aria-label="GitHub">GH</a>
+                    <a href="https://in.linkedin.com/in/cheela-aksheth-kumar-9a808730b" target="_blank"
+                        rel="noopener noreferrer" class="social-circle" aria-label="LinkedIn">In</a>
+                    <a href="mailto:akshethkumar0709@gmail.com" class="social-circle" aria-label="Email">@</a>
+                    <a href="Resume.pdf" download="Cheela_Aksheth_Kumar_Resume.pdf" class="social-circle"
+                        aria-label="Resume PDF">CV</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="container footer-bottom">
+            <p class="copyright">©<span id="currentYear">2026</span> Cheela Aksheth Kumar. All Rights Reserved.</p>
+            <div class="footer-links">
+                <a href="#hero">Home</a>
+                <a href="#projects">Work</a>
+                <a href="#services">Skills</a>
+                <a href="#credentials">Credentials</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- CERTIFICATE / PROJECT / CONTACT MODAL -->
+    <div class="modal-backdrop" id="infoModal" hidden aria-hidden="true" role="dialog" aria-modal="true"
+        aria-labelledby="modalTitle">
+        <div class="modal-card">
+            <button type="button" class="modal-close" id="modalCloseBtn" aria-label="Close modal">✕</button>
+            <div id="modalBody"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
